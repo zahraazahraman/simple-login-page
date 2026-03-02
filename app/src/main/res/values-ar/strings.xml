@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">مافروس</string>
+    <string name="user_name_label">اسم المستخدم</string>
+    <string name="password_label">كلمة المرور</string>
+    <string name="confirm_password_label">تأكيد كلمة المرور</string>
+    <string name="welcoming_message">أهلاً بك %1$s</string>
+    <string name="today_is">اليوم هو %1$s</string>
+    <string name="error_message">اسم المستخدم أو كلمة المرور غير صالحة</string>
+    <string name="theme_toggle_description">التبديل بين الوضع المظلم والمضيء</string>
+    <string name="signup_text">ليس لديك حساب؟ سجل الآن</string>
+    <string name="signup_button">تسجيل</string>
+    <string name="passwords_dont_match">كلمات المرور غير متطابقة</string>
+    <string name="user_exists">اسم المستخدم موجود بالفعل</string>
+    <string name="signup_success">تم إنشاء الحساب بنجاح</string>
+    <string name="welcome_safe_space">مرحباً بك في مساحتك الآمنة</string>
+    <string name="music_toggle_description">تبديل الموسيقى الخلفية</string>
+    <string name="back_button_description">العودة</string>
+    <string name="splash_tagline">مكان هادئ لأفكارك.</string>
+    <string name="language_toggle_description">تغيير اللغة</string>
+</resources>

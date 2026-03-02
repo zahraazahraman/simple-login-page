@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Mavros</string>
+    <string name="user_name_label">Username</string>
+    <string name="password_label">Password</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <string name="welcoming_message">Welcome %1$s</string>
+    <string name="today_is">Today is %1$s</string>
+    <string name="error_message">Invalid Username or Password</string>
+    <string name="theme_toggle_description">Toggle between dark and light mode</string>
+    <string name="signup_text">Don\'t have an account? Sign Up</string>
+    <string name="signup_button">Sign Up</string>
+    <string name="passwords_dont_match">Passwords do not match</string>
+    <string name="user_exists">Username already exists</string>
+    <string name="signup_success">Account created successfully</string>
+    <string name="welcome_safe_space">Welcome back to your safe space</string>
+    <string name="music_toggle_description">Toggle background music</string>
+    <string name="back_button_description">Go back</string>
+    <string name="splash_tagline">A quiet place for your thoughts.</string>
+    <string name="language_toggle_description">Change language</string>
+
+    <string-array name="credentials">
+        <item>Zahraa:1234</item>
+        <item>Ali:5678</item>
+        <item>Sara:password123</item>
+        <item>Guest:guest</item>
+    </string-array>
+</resources>
